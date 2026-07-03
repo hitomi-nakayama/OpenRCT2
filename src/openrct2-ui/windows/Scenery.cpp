@@ -288,7 +288,9 @@ namespace OpenRCT2::Ui::Windows
             SceneryRemoveGhostToolPlacement();
             removeProvisionalTilesFromMap();
             HideGridlines();
-            ViewportSetVisibility(ViewportVisibility::standard);
+
+            // ViewportSetVisibility(ViewportVisibility::standard);
+            ViewportResetVisibility();
 
             if (gWindowSceneryScatterEnabled)
             {

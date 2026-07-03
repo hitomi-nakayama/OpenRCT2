@@ -1242,6 +1242,19 @@ namespace OpenRCT2
     }
 
     /**
+     * Reset the visibility mode to the user's preferences.
+     * This typically used for resetting the viewport visibility settings when
+     * a window has been closed.
+     */
+    void ViewportResetVisibility() {
+        bool allowResetVisibility = false;
+        if (allowResetVisibility)
+        {
+            ViewportSetVisibility(ViewportVisibility::standard);
+        }
+    }
+
+    /**
      *
      *  rct2: 0x006CB70A
      */

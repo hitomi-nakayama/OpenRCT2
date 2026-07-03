@@ -257,7 +257,8 @@ namespace OpenRCT2::Ui::Windows
         void onClose() override
         {
             FootpathUpdateProvisional();
-            ViewportSetVisibility(ViewportVisibility::standard);
+            // ViewportSetVisibility(ViewportVisibility::standard);
+            ViewportResetVisibility();
             gMapSelectFlags.unset(MapSelectFlag::enableConstruct);
 
             auto* windowMgr = GetWindowManager();

@@ -124,7 +124,8 @@ namespace OpenRCT2::Ui::Windows
         void onClose() override
         {
             RideConstructionInvalidateCurrentTrack();
-            ViewportSetVisibility(ViewportVisibility::standard);
+            // ViewportSetVisibility(ViewportVisibility::standard);
+            ViewportResetVisibility();
 
             gMapSelectFlags.unset(MapSelectFlag::enableConstruct);
             gMapSelectFlags.unset(MapSelectFlag::enableArrow);

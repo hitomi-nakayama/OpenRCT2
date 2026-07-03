@@ -213,6 +213,7 @@ namespace OpenRCT2
     void HideLandRights();
     void ShowConstructionRights();
     void HideConstructionRights();
+    void ViewportResetVisibility();
     void ViewportSetVisibility(ViewportVisibility mode);
 
     InteractionInfo GetMapCoordinatesFromPos(const ScreenCoordsXY& screenCoords, int32_t flags);

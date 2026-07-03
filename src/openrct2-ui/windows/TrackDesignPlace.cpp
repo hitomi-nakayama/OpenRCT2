@@ -128,7 +128,10 @@ namespace OpenRCT2::Ui::Windows
         void onClose() override
         {
             clearProvisional();
-            ViewportSetVisibility(ViewportVisibility::standard);
+
+            //ViewportSetVisibility(ViewportVisibility::standard);
+            ViewportResetVisibility();
+
             gMapSelectFlags.unset(MapSelectFlag::enableConstruct);
             gMapSelectFlags.unset(MapSelectFlag::enableArrow);
             HideGridlines();
